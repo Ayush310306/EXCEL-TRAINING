@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "vitest run tests/ui.test.jsx && node tests/engine-check.mjs && node tests/module2.test.mjs && node tests/module3.test.mjs"
+    "test": "vitest run tests/ui.test.jsx && node tests/engine-check.mjs && node tests/module2.test.mjs && node tests/module3.test.mjs && node tests/keyboard.test.mjs"
   },
   "dependencies": {
     "hyperformula": "^2.7.0",
