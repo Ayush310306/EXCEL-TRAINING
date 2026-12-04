@@ -1,0 +1,132 @@
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,system-ui,sans-serif;background:#f3f6f4;color:#1d2b24}
+nav{background:#107c41;color:#fff;padding:10px 20px;display:flex;gap:16px;align-items:center}
+button{cursor:pointer;border:0;border-radius:8px;padding:8px 14px;background:#107c41;color:#fff;font-size:14px}
+button.alt{background:#e3ece7;color:#1d2b24}button:disabled{opacity:.5}
+.wrap{max-width:1100px;margin:auto;padding:24px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 8px #0001}
+.bar{height:8px;background:#dde8e1;border-radius:4px}.bar i{display:block;height:100%;background:#107c41;border-radius:4px}
+.lay{display:grid;grid-template-columns:340px 1fr;gap:16px;padding:16px}
+.grid{overflow:auto;max-height:70vh;background:#fff;border-radius:10px}
+table{border-collapse:collapse;font-size:13px}td,th{border:1px solid #d5ddd8;padding:3px 8px;min-width:70px;height:24px;white-space:nowrap}
+th{background:#eef3f0;position:sticky;top:0}td.n{background:#eef3f0;text-align:center;position:sticky;left:0}
+td.s{outline:2px solid #107c41;outline-offset:-2px}.fb{padding:10px;border-radius:8px;margin-top:10px}
+.ok{background:#d8f3e2}.bad{background:#fde0dc}input.fx{width:100%;padding:6px;font-family:monospace}
+.tab{padding:6px 12px;border-radius:6px 6px 0 0;background:#e3ece7;margin-right:2px}.tab.on{background:#107c41;color:#fff}
+.hl{background:#fff3b0}details{margin:6px 0}code{background:#eef3f0;padding:1px 4px;border-radius:4px}
+
+/* Module 2 learning workspace */
+.m2-layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:14px;padding:14px;align-items:start}
+.m2-sidebar{position:sticky;top:10px;max-height:calc(100vh - 24px);overflow:auto;padding:16px}
+.m2-sidebar h3{font-size:17px;line-height:1.35;margin:4px 0 14px}
+.m2-progress{display:flex;justify-content:space-between;font-size:12px;margin-bottom:8px;color:#35634a}
+.m2-level{border-top:1px solid #e5ebe7;margin-top:14px;padding-top:8px}
+.m2-level h4{font-size:12px;color:#52645a;text-transform:uppercase;letter-spacing:.04em;margin:8px 0}
+.m2-topic{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;background:transparent;color:#24352c;padding:8px;border-radius:8px;font-size:12px;line-height:1.3;margin:2px 0}
+.m2-topic span:first-child{min-width:22px;color:#107c41;font-weight:700}
+.m2-topic.selected{background:#e2f2e8;color:#075b30;font-weight:650}
+.m2-main{min-width:0;display:flex;flex-direction:column;gap:12px}
+.m2-learning{padding:18px}
+.m2-breadcrumb{font-size:11px;color:#668072;font-weight:700;letter-spacing:.07em}
+.m2-learning h2{font-size:22px;margin:7px 0 12px}
+.m2-stage-tabs,.m2-exercise-nav{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 16px}
+.m2-stage-tabs button,.m2-exercise-nav button{font-size:12px}
+.m2-concept{max-width:900px;font-size:14px;line-height:1.55}
+.m2-concept h3{margin:12px 0 6px}.m2-concept h4{margin:14px 0 4px;color:#315b43}
+.m2-concept p{margin:5px 0 10px}
+.m2-example,.m2-note{background:#f0f6f2;border:1px solid #dce9e0;border-radius:9px;padding:11px;margin:12px 0;font-size:13px}
+.m2-example code{display:block;margin:8px 0;padding:8px;white-space:normal;overflow-wrap:anywhere}
+.m2-practice{font-size:14px}.m2-task-head{display:flex;justify-content:space-between;font-size:11px;color:#52715e;font-weight:700;letter-spacing:.04em}
+.m2-practice h3{margin:8px 0}.m2-practice>p{line-height:1.5}
+.m2-actions{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
+.m2-exercise-footer{display:flex;justify-content:space-between;gap:8px;margin-top:18px;padding-top:12px;border-top:1px solid #e5ebe7}
+.m2-workspace{padding:12px;min-width:0}
+.m2-workbook-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-size:14px}
+.m2-workbook-head small{display:block;color:#6b7c72;font-size:11px;margin-top:3px}
+.m2-workbook-head button{font-size:11px;padding:6px 9px}
+.m2-sheet-tabs{display:flex;gap:3px;overflow:auto;border-bottom:1px solid #d6e0da}
+.m2-sheet-tabs button{border-radius:6px 6px 0 0;background:#e8efeb;color:#31483a;white-space:nowrap;padding:7px 12px;font-size:12px}
+.m2-sheet-tabs button.active{background:#107c41;color:white}
+.m2-formula-row{display:flex;align-items:center;gap:8px;margin:8px 0}
+.m2-formula-row b{min-width:48px;font-size:13px}.m2-formula-row input{flex:1;min-width:0;padding:7px;border:1px solid #cbd7cf;border-radius:5px;font-family:monospace}
+.m2-formula-row button{padding:7px 10px}
+.m2-grid-wrap{overflow:auto;max-height:440px;border:1px solid #d7e0da;border-radius:7px;background:white}
+.m2-grid{border-collapse:collapse;font-size:12px;min-width:100%}
+.m2-grid td,.m2-grid th{border:1px solid #dce3de;padding:4px 8px;min-width:82px;height:27px;white-space:nowrap}
+.m2-grid thead th{position:sticky;top:0;z-index:2;background:#edf3ef;text-align:center}
+.m2-grid .m2-rowhead{position:sticky;left:0;z-index:1;background:#edf3ef;text-align:center;min-width:42px}
+.m2-grid td.selected-cell{outline:2px solid #107c41;outline-offset:-2px;background:#e7f5eb}
+.m2-tools{border-top:1px solid #e1e8e3;margin-top:10px;padding-top:8px}
+.m2-tool-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:7px 0;font-size:12px}
+.m2-tool-row>b{min-width:135px;color:#345640}
+.m2-tool-row button{font-size:11px;padding:6px 8px}
+.m2-tool-row input{width:125px;min-width:0;padding:6px;border:1px solid #cbd7cf;border-radius:5px}
+.m2-tool-row label{display:flex;align-items:center;gap:5px}.m2-tool-row label input{width:62px}
+.m2-tools>small{color:#65766c;font-size:10px}
+.m2-bottom-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:#52675a}
+.m2-bottom-nav button{font-size:12px}
+@media(max-width:900px){.m2-layout{grid-template-columns:1fr}.m2-sidebar{position:static;max-height:300px}.m2-topic{display:inline-flex;width:auto;max-width:240px;vertical-align:top}.m2-level{margin-top:8px}.m2-grid-wrap{max-height:380px}}
+@media(max-width:600px){.m2-layout{padding:8px}.m2-learning h2{font-size:18px}.m2-workbook-head{align-items:flex-start;flex-direction:column}.m2-bottom-nav span{display:none}.m2-exercise-footer{flex-direction:column}}
+.m2-grid td.range-selected{background:#edf7f0}
+.m2-grid td.selected-cell{background:#d8f0e0;outline:2px solid #107c41;outline-offset:-2px}
+
+
+/* Module 3 – Excel tools, features and shortcuts */
+.m3-layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:14px;padding:14px;align-items:start}
+.m3-sidebar{position:sticky;top:10px;max-height:calc(100vh - 24px);overflow:auto;padding:16px}
+.m3-sidebar h3{font-size:17px;line-height:1.35;margin:4px 0 14px}
+.m3-progress{font-size:12px;color:#466a54;margin:10px 0 6px}
+.m3-progressbar{height:7px;background:#e2ebe5;border-radius:8px;overflow:hidden;margin-bottom:12px}
+.m3-progressbar i{display:block;height:100%;background:#107c41}
+.m3-topic{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:transparent;color:#273b2f;padding:9px 8px;margin:2px 0;font-size:12px;line-height:1.3}
+.m3-topic span{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:50%;background:#e6eee9;color:#107c41;font-weight:700}
+.m3-topic.active{background:#e2f2e8;color:#075b30;font-weight:700}
+.m3-main{min-width:0;display:grid;grid-template-columns:minmax(280px,.78fr) minmax(480px,1.22fr);gap:12px;align-items:start}
+.m3-learn,.m3-workspace{padding:15px;min-width:0}
+.m3-kicker{font-size:10px;color:#64806d;font-weight:700;letter-spacing:.07em}
+.m3-learn h2{font-size:21px;margin:7px 0 12px}
+.m3-stages,.m3-exercise-nav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.m3-stages button,.m3-exercise-nav button{font-size:11px;padding:7px 9px;background:#e8efeb;color:#31483a}
+.m3-stages button.active,.m3-exercise-nav button.active{background:#107c41;color:#fff}
+.m3-concept,.m3-demo,.m3-exercise{font-size:13px;line-height:1.5}
+.m3-concept h4{margin:13px 0 4px;color:#315b43}
+.m3-concept p,.m3-demo p,.m3-exercise p{margin:5px 0 10px}
+.m3-example,.m3-hint{background:#f0f6f2;border:1px solid #dce9e0;border-radius:8px;padding:10px;margin:10px 0}
+.m3-exercise>small{font-size:10px;color:#65816d;font-weight:700;letter-spacing:.06em}
+.m3-exercise h3{font-size:17px;margin:6px 0}
+.m3-actions{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.m3-actions button{font-size:11px;padding:7px 9px}
+.m3-feedback{padding:9px;border-radius:7px;margin:9px 0;font-size:12px}
+.m3-feedback.success{background:#dcf4e4;color:#145c31}
+.m3-feedback.error{background:#fde5e1;color:#8b2c22}
+.m3-exercise-nav{justify-content:space-between}
+.m3-workbook-head{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:13px;margin-bottom:9px}
+.m3-workbook-head small{display:block;color:#6a7d71;font-size:10px;margin-top:3px}
+.m3-workbook-head button{font-size:10px;padding:6px 8px}
+.m3-sheet-tabs{display:flex;gap:3px;overflow:auto;border-bottom:1px solid #d6e0da;margin-bottom:8px}
+.m3-sheet-tabs button{border-radius:6px 6px 0 0;background:#e8efeb;color:#31483a;white-space:nowrap;padding:7px 10px;font-size:11px}
+.m3-sheet-tabs button.active{background:#107c41;color:white}
+.m3-toolbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid #edf1ee;font-size:10px}
+.m3-toolbar b{color:#345640;margin-right:2px}
+.m3-toolbar label{display:flex;align-items:center;gap:4px;color:#52675a}
+.m3-toolbar select,.m3-toolbar input{max-width:135px;min-width:70px;padding:5px;border:1px solid #cbd7cf;border-radius:5px;background:#fff;font-size:11px}
+.m3-toolbar button{font-size:10px;padding:6px 8px}
+.m3-grid-wrap{overflow:auto;max-height:430px;border:1px solid #d7e0da;border-radius:7px;background:#fff;margin-top:9px}
+.m3-grid{border-collapse:separate;border-spacing:0;font-size:11px;min-width:100%}
+.m3-grid th,.m3-grid td{border-right:1px solid #dce3de;border-bottom:1px solid #dce3de;padding:5px 8px;min-width:82px;height:27px;white-space:nowrap}
+.m3-grid thead th{position:sticky;top:0;z-index:3;background:#edf3ef;text-align:left}
+.m3-grid th.styled{background:#176b3c;color:#fff}
+.m3-grid .freeze-top{position:sticky;top:0;z-index:4}
+.m3-grid .freeze-first{position:sticky;left:0;z-index:2;background:#f2f6f3}
+.m3-grid thead th.freeze-first{z-index:5}
+.m3-grid td.selected{outline:2px solid #107c41;outline-offset:-2px;background:#e6f4ea}
+.m3-grid td.conditional{background:#fff0ad;color:#6c4b00;font-weight:700}
+.m3-grid tfoot th{background:#e4efe7;position:sticky;bottom:0}
+.m3-pivot{margin-top:12px;padding:10px;background:#f7faf8;border:1px solid #dce7df;border-radius:8px;font-size:11px}
+.m3-pivot table{border-collapse:collapse;margin-top:6px}
+.m3-pivot td,.m3-pivot th{border:1px solid #d6e0da;padding:5px 8px}
+.m3-note{display:block;color:#687b70;font-size:10px;line-height:1.5;margin-top:10px}
+.m3-toast{position:sticky;bottom:4px;background:#e2f2e8;border:1px solid #c8e1d0;color:#155a32;border-radius:7px;padding:7px 9px;margin-top:8px;font-size:11px}
+@media(max-width:1150px){.m3-main{grid-template-columns:1fr}.m3-sidebar{position:static;max-height:250px}.m3-topic{display:inline-flex;width:auto;max-width:230px;vertical-align:top}}
+@media(max-width:650px){.m3-layout{grid-template-columns:1fr;padding:8px}.m3-workbook-head{align-items:flex-start;flex-direction:column}.m3-toolbar label{width:100%}}
+
+.m3-grid.table-active thead th{background:#176b3c;color:#fff}.m3-grid.table-active tbody tr:nth-child(even){background:#f3f8f5}
