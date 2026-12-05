@@ -1,4 +1,4 @@
-import React,{useMemo,useRef,useState} from 'react';
+import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {buildBase} from './data.js';
 import {mk,prep,unprep,val} from './engine.js';
 import {TOPICS,MODULE3_TOPICS,MODULE3_EXERCISES} from './module3-data.js';
@@ -17,6 +17,7 @@ export default function ModuleThree({done={},mark=()=>{}}){
  const rows=sheetRows.slice(1);
  const visible=useMemo(()=>{let list=rows.map((row,i)=>({__row:i+1,...Object.fromEntries(headers.map((h,c)=>[h,val(H.getCellValue({sheet:id,row:i+1,col:c}))]))}));if(sort?.sheet===sheet)list.sort((a,b)=>String(a[sort.key]??'').localeCompare(String(b[sort.key]??''),undefined,{numeric:true,sensitivity:'base'})*(sort.dir==='desc'?-1:1));if(filter[sheet])list=list.filter(r=>String(r[filter[sheet].key])===String(filter[sheet].value));if(search)list=list.filter(r=>Object.entries(r).some(([k,v])=>k!=='__row'&&String(v).toLowerCase().includes(search.toLowerCase())));return list;},[revision,rows,headers,id,sort,filter,sheet,search]);
  const topic=TOPICS[topicIndex],ex=topic.exercises[exerciseIndex],addr=(r,c)=>({sheet:id,row:r,col:c}),active=visible[sel.r],actualRow=active?.__row??1;
+ useEffect(()=>{const wrap=gridRef.current,td=wrap?.querySelector?.('td.m3-active-cell');if(!wrap||!td||!td.getBoundingClientRect)return;const w=wrap.getBoundingClientRect(),t=td.getBoundingClientRect();if(t.right>w.right)wrap.scrollLeft+=t.right-w.right+8;else if(t.left<w.left+150)wrap.scrollLeft-=w.left+150-t.left;if(t.bottom>w.bottom)wrap.scrollTop+=t.bottom-w.bottom+8;else if(t.top<w.top+30)wrap.scrollTop-=w.top+30-t.top},[sheet,sel.r,sel.c]);
  const raw=unprep(H.getCellSerialized(addr(actualRow,sel.c))??'');
  const bounds=()=>range?{r1:Math.min(range.start.r,range.end.r),r2:Math.max(range.start.r,range.end.r),c1:Math.min(range.start.c,range.end.c),c2:Math.max(range.start.c,range.end.c)}:{r1:sel.r,r2:sel.r,c1:sel.c,c2:sel.c};
  const selected=(r,c)=>{const b=bounds();return r>=b.r1&&r<=b.r2&&c>=b.c1&&c<=b.c2};

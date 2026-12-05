@@ -181,3 +181,16 @@ td.s{outline:2px solid #107c41;outline-offset:-2px}.fb{padding:10px;border-radiu
 .m2-grid td.practice,td.practice{background:#fff8e1}
 .m2-grid td.practice-head{background:#ffe9a8;font-weight:700}
 .m2-grid td.selected-cell.practice,td.s.practice{background:#d8f0e0}
+
+/* Spreadsheet feel: cells behave like cells (cell cursor, no text-selection highlight), and only the sheet box scrolls */
+.grid td,.grid th,.m2-grid td,.m2-grid th,.m3-grid td,.m3-grid th,.m3-pivot td{-webkit-user-select:none;user-select:none;cursor:cell}
+.grid th,.m2-grid th,.m3-grid th{cursor:default}
+.grid,.m2-grid-wrap,.m3-grid-wrap{overscroll-behavior:contain;overflow:auto;max-width:100%}
+.grid{max-height:440px}
+.m2-workspace,.m2-main,.m2-learning{min-width:0}
+.grid table,.m2-grid{width:max-content;min-width:100%}
+.m2-grid td,.m2-grid th{max-width:260px;overflow:hidden;text-overflow:ellipsis}
+.m2-grid-wrap,.grid,.m3-grid-wrap{-webkit-tap-highlight-color:transparent}
+::selection{background:#c9e8d4}
+.grid td::selection,.m2-grid td::selection,.m3-grid td::selection{background:transparent}
+.lay>*,.m2-layout>*,.m3-layout>*{min-width:0}.lay{grid-template-columns:340px minmax(0,1fr)}
