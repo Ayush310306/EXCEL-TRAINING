@@ -1,7 +1,9 @@
-import {MODULE3_TOPICS,MODULE3_EXERCISES} from '../src/module3.jsx';
-const assert=(ok,msg)=>{if(!ok)throw new Error(msg);console.log('ok',msg)};
-assert(MODULE3_TOPICS.length===8,'Module 3 has 8 topics');
-assert(MODULE3_TOPICS.every(t=>t.demo&&t.exercises.length===3),'Every topic has one demo and three exercises');
-assert(MODULE3_EXERCISES.length===24,'Module 3 has exactly 24 exercises');
-assert(new Set(MODULE3_EXERCISES.map(e=>e.id)).size===24,'Exercise IDs are unique');
-assert(MODULE3_TOPICS.map(t=>t.title).join('|')==='Sorting Data|Filtering Data|Excel Tables|Cell Formatting|Conditional Formatting|Freeze Panes|Keyboard Shortcuts|PivotTables','Curriculum contains the eight agreed topics');
+import assert from 'node:assert/strict';
+import {MODULE3_TOPICS,MODULE3_EXERCISES} from '../src/module3-data.js';
+assert.equal(MODULE3_TOPICS.length,8);
+assert(MODULE3_TOPICS.every(t=>t.exercises.length===3));
+assert.equal(MODULE3_EXERCISES.length,24);
+assert(MODULE3_TOPICS.every(t=>t.exercises.every(e=>e.length===5)));
+const used=new Set(MODULE3_TOPICS.flatMap(t=>t.exercises.map(e=>e[4])));
+assert.deepEqual([...used].sort(),['Customer Master','Meal Details','Menu','Nutrition','Summary']);
+console.log('Meal-data tools module checks passed.');
